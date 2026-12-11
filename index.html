@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>私の好きな静岡の観光スポット</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Meiryo", sans-serif;
+            background-color: #f5f8fa;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, #247ba0, #70c1b3);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .intro h2 {
+            color: #247ba0;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .intro p {
+            font-size: 16px;
+        }
+
+        .places {
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 25px;
+        }
+
+        .card h3 {
+            color: #247ba0;
+            font-size: 24px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #70c1b3;
+            padding-bottom: 8px;
+        }
+
+        .card p {
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        .point {
+            background-color: #eef8f7;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .point strong {
+            color: #247ba0;
+        }
+
+        footer {
+            background-color: #247ba0;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 700px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            .card img {
+                height: 230px;
+            }
+
+            .card-content {
+                padding: 18px;
+            }
+
+            .card h3 {
+                font-size: 21px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ヘッダー -->
+    <header>
+        <h1>私の好きな静岡の観光スポット</h1>
+        <p>静岡県のおすすめ観光地を紹介します。</p>
+    </header>
+
+    <main class="container">
+
+        <!-- はじめに -->
+        <section class="intro">
+            <h2>おすすめの観光スポット 4選</h2>
+
+            <p>
+                静岡県には、自然や歴史、食べ物など、
+                たくさんの魅力的な観光スポットがあります。
+                今回は、私が好きな静岡県の観光スポットを
+                4つ紹介します。
+            </p>
+        </section>
+
+        <section class="places">
+
+            <!-- 1. 三保の松原 -->
+            <div class="card">
+
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Miho_no_Matsubara_and_Mount_Fuji.JPG?width=1200"
+                    alt="三保の松原"
+                >
+
+                <div class="card-content">
+
+                    <h3>1. 三保の松原（みほのまつばら）</h3>
+
+                    <p>
+                        三保の松原は、静岡県静岡市清水区にある
+                        とても有名な観光スポットです。
+                        美しい海岸とたくさんの松の木があり、
+                        天気がいい日には富士山を見ることができます。
+                    </p>
+
+                    <p>
+                        海と松林、そして富士山の景色を
+                        一緒に楽しめるところが大きな魅力です。
+                        また、自然の中をゆっくり散歩したり、
+                        写真を撮ったりすることもできます。
+                    </p>
+
+                    <p>
+                        私は、きれいな自然と富士山の景色が
+                        とても好きです。
+                        静岡県に来たら、ぜひ一度行ってみたい場所です。
+                    </p>
+
+                    <div class="point">
+                        <strong>おすすめポイント：</strong>
+                        富士山、海、松林の美しい景色を楽しめます。
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 2. エスパルスドリームプラザ -->
+            <div class="card">
+
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/S-PULSE_DREAM_PLAZA_and_Shimizu_Marine_Park_02.jpg?width=1200"
+                    alt="エスパルスドリームプラザ"
+                >
+
+                <div class="card-content">
+
+                    <h3>2. エスパルスドリームプラザ</h3>
+
+                    <p>
+                        エスパルスドリームプラザは、
+                        静岡市清水区にある人気の観光スポットです。
+                        買い物や食事、映画などを楽しむことができます。
+                    </p>
+
+                    <p>
+                        建物の中には、いろいろなお店やレストランがあり、
+                        静岡のおいしい食べ物も楽しめます。
+                        また、近くには海があり、
+                        海の景色を見ながらゆっくり過ごすことができます。
+                    </p>
+
+                    <p>
+                        友達や家族と一緒に行って、
+                        食事をしたり、買い物をしたりできるので、
+                        とても楽しい場所だと思います。
+                    </p>
+
+                    <div class="point">
+                        <strong>おすすめポイント：</strong>
+                        食事、買い物、映画などを楽しめます。
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 3. 久能山東照宮 -->
+            <div class="card">
+
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/231006_Kunozan_Tosho-gu_Shizuoka_Japan08s3.jpg?width=1200"
+                    alt="久能山東照宮"
+                >
+
+                <div class="card-content">
+
+                    <h3>3. 久能山東照宮（くのうざんとうしょうぐう）</h3>
+
+                    <p>
+                        久能山東照宮は、静岡県静岡市にある
+                        歴史のある有名な神社です。
+                        徳川家康にゆかりのある場所として知られています。
+                    </p>
+
+                    <p>
+                        神社の建物はとても美しく、
+                        日本の伝統的な建築を見ることができます。
+                        周りには自然も多く、
+                        静かな雰囲気の中で観光を楽しめます。
+                    </p>
+
+                    <p>
+                        また、日本の歴史や文化について
+                        学ぶことができる場所でもあります。
+                        私は、日本の昔の建物や歴史に興味があるので、
+                        この場所に行ってみたいです。
+                    </p>
+
+                    <div class="point">
+                        <strong>おすすめポイント：</strong>
+                        日本の歴史、文化、美しい神社を楽しめます。
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 4. 清水港クルーズ -->
+            <div class="card">
+
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Mt._Fuji_beyond_Miho_no_Matsubara_on_Shimizu_bay_ship.jpg?width=1200"
+                    alt="清水港クルーズ"
+                >
+
+                <div class="card-content">
+
+                    <h3>4. 清水港クルーズ</h3>
+
+                    <p>
+                        清水港クルーズは、静岡県の清水港から
+                        船に乗って海の景色を楽しむことができる
+                        観光体験です。
+                    </p>
+
+                    <p>
+                        船の上からは、広い海や港の景色を
+                        見ることができます。
+                        天気がいい日には、富士山も見ることができます。
+                        普段とは違う景色を楽しめるところが魅力です。
+                    </p>
+
+                    <p>
+                        私は、船に乗って海の風を感じながら、
+                        きれいな景色を見てみたいです。
+                        友達と一緒に行けば、
+                        楽しい思い出になると思います。
+                    </p>
+
+                    <div class="point">
+                        <strong>おすすめポイント：</strong>
+                        船の上から海や富士山の景色を楽しめます。
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer>
+        <p>© 2026 私の好きな静岡の観光スポット</p>
+        <p>最後まで見ていただき、ありがとうございました。</p>
+    </footer>
+
+</body>
+</html>
